@@ -1,22 +1,22 @@
 {
   "BTC": {
-    "signal": "BUY",
-    "price": 47354.0,
-    "time": "2026-12-09 01:09:05 UTC"
+    "signal": "HOLD",
+    "price": 49688.0,
+    "time": "2026-12-09 13:50:37 UTC"
   },
   "ETH": {
     "signal": "HOLD",
-    "price": 1426.91,
-    "time": "2026-12-09 01:09:05 UTC"
+    "price": 1476.94,
+    "time": "2026-12-09 13:50:38 UTC"
   },
   "XRP": {
-    "signal": "HOLD",
-    "price": 0.788797,
-    "time": "2026-12-09 01:09:05 UTC"
+    "signal": "BUY",
+    "price": 0.80942,
+    "time": "2026-12-09 13:50:38 UTC"
   },
   "GALA": {
-    "signal": "HOLD",
-    "price": 0.00117093,
-    "time": "2026-12-09 01:09:05 UTC"
+    "signal": "BUY",
+    "price": 0.00116993,
+    "time": "2026-12-09 13:50:39 UTC"
   }
 }
